@@ -297,7 +297,7 @@
   <!-- Work -->
   <g transform="translate(10, 120)" class="msg-3">
     <rect width="372" height="66" rx="18" class="bubble" />
-    <text x="15" y="27">I’m a Pre-Final year B.Tech Computer Science student at</text>
+    <text x="15" y="27">I’m a Pre-Final year B.Tech CSE student at</text>
     <text x="15" y="50">NMIMS University, graduating in 2028.</text>
   </g>
 
