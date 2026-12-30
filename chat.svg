@@ -297,8 +297,8 @@
   <!-- Interests -->
   <g transform="translate(10, 120)" class="msg-3">
     <rect width="370" height="92" rx="18" class="bubble" />
-    <text x="15" y="27">I’m into AI/ML, mostly deep learning,</text>
-    <text x="15" y="50">spatiotemporal forecasting and NLP.</text>
+    <text x="15" y="27">I’m into AI/ML, particularly LLMs, RAG,</text>
+    <text x="15" y="50"> Agentic AI and NLP.</text>
     <text x="15" y="73">Always happy to chat about any of these.</text>
   </g>
 
@@ -322,11 +322,11 @@
 
   <!-- Award -->
   <g transform="translate(10, 218)" class="msg-4">
-    <rect width="520" height="126" rx="18" class="bubble" />
+    <rect width="380" height="126" rx="18" class="bubble" />
     <text x="15" y="27">I was Awarded an Honorable Mention for</text>
-    <text x="15" y="50">showcasing Expertise in AI at ANRF AISEHACK 2026</text>
-    <text x="15" y="73">Organized by IIIT Hyderabad in Collaboration</text>
-    <text x="15" y="96">with IIT Delhi</text>
+    <text x="15" y="50">showcasing Expertise in AI at ANRF</text>
+    <text x="15" y="73">AISEHack 2026 Organized by IIIT Hyd in</text>
+    <text x="15" y="96">collaboration with IIT Delhi</text>
   </g>
 
   <!-- typing 5 -->
