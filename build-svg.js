@@ -22,4 +22,5 @@ const svg = fs
   .replace(/\{(\w+)\}/g, (match, key) => values[key] ?? match)
 
 fs.writeFileSync('chat.svg', svg)
+fs.writeFileSync('profile.svg', svg)
 console.log('Updated chat.svg')
