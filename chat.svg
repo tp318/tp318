@@ -297,8 +297,8 @@
   <!-- Work -->
   <g transform="translate(10, 120)" class="msg-3">
     <rect width="372" height="66" rx="18" class="bubble" />
-    <text x="15" y="27">I’m a B.Tech Computer Science student at</text>
-    <text x="15" y="50">NMIMS MPSTME, graduating in 2028.</text>
+    <text x="15" y="27">I’m a Pre-Final year B.Tech Computer Science student at</text>
+    <text x="15" y="50">NMIMS University, graduating in 2028.</text>
   </g>
 
   <!-- typing 4 -->
@@ -322,8 +322,8 @@
   <!-- Interests -->
   <g transform="translate(10, 192)" class="msg-4">
     <rect width="370" height="92" rx="18" class="bubble" />
-    <text x="15" y="27">I’m into AI/ML, mostly deep learning,</text>
-    <text x="15" y="50">spatiotemporal forecasting and NLP. </text>
+    <text x="15" y="27">I’m into AI/ML, particularly LLMs,RAG,</text>
+    <text x="15" y="50">Agentic AI and NLP. </text>
     <text x="15" y="73">Always happy to chat about any of these.</text>
   </g>
 
