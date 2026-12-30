@@ -1,4 +1,4 @@
-<svg width="550" height="500" viewBox="0 0 550 500" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="550" height="479" viewBox="0 0 550 479" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <style>
     .bubble {
       fill: #e9e9eb;
@@ -125,33 +125,33 @@
     @keyframes msg-4 {
       0% {
         opacity: 0;
-        transform: translate(10px, 197px);
+        transform: translate(10px, 223px);
       }
       100% {
         opacity: 1;
-        transform: translate(10px, 192px);
+        transform: translate(10px, 218px);
       }
     }
 
     @keyframes msg-5 {
       0% {
         opacity: 0;
-        transform: translate(10px, 295px);
+        transform: translate(10px, 344px);
       }
       100% {
         opacity: 1;
-        transform: translate(10px, 290px);
+        transform: translate(10px, 339px);
       }
     }
 
     @keyframes msg-6 {
       0% {
         opacity: 0;
-        transform: translate(10px, 367px);
+        transform: translate(10px, 442px);
       }
       100% {
         opacity: 1;
-        transform: translate(10px, 362px);
+        transform: translate(10px, 437px);
       }
     }
 
@@ -273,8 +273,8 @@
   <!-- Work -->
   <g transform="translate(10, 48)" class="msg-2">
     <rect width="372" height="66" rx="18" class="bubble" />
-    <text x="15" y="27">I’m a B.Tech Computer Science student at</text>
-    <text x="15" y="50">NMIMS MPSTME, graduating in 2028.</text>
+    <text x="15" y="27">I’m a Pre-Final year B.Tech CS Student at</text>
+    <text x="15" y="50">NMIMS University, graduating in 2028.</text>
   </g>
 
   <!-- typing 3 -->
@@ -298,7 +298,7 @@
   <g transform="translate(10, 120)" class="msg-3">
     <rect width="370" height="92" rx="18" class="bubble" />
     <text x="15" y="27">I’m into AI/ML, particularly LLMs, RAG,</text>
-    <text x="15" y="50"> Agentic AI and NLP.</text>
+    <text x="15" y="50">Agentic AI and NLP.</text>
     <text x="15" y="73">Always happy to chat about any of these.</text>
   </g>
 
@@ -322,7 +322,7 @@
 
   <!-- Award -->
   <g transform="translate(10, 218)" class="msg-4">
-    <rect width="380" height="126" rx="18" class="bubble" />
+    <rect width="380" height="115" rx="18" class="bubble" />
     <text x="15" y="27">I was Awarded an Honorable Mention for</text>
     <text x="15" y="50">showcasing Expertise in AI at ANRF</text>
     <text x="15" y="73">AISEHack 2026 Organized by IIIT Hyd in</text>
@@ -330,7 +330,7 @@
   </g>
 
   <!-- typing 5 -->
-  <g transform="translate(10, 350)" class="typing-5">
+  <g transform="translate(10, 339)" class="typing-5">
     <rect x="8.27246" width="69.7276" height="42" rx="20.9774" class="bubble" />
     <circle cx="13.591" cy="33.091" r="7.68185" class="bubble" />
     <circle cx="3.54547" cy="41.9547" r="3.54547" class="bubble" />
@@ -347,14 +347,17 @@
   </g>
 
   <!-- GitHub -->
-  <g transform="translate(10, 350)" class="msg-5">
-    <rect width="315" height="66" rx="18" class="bubble" />
-    <text x="15" y="27">You can find my work on GitHub at</text>
-    <text x="15" y="50"><a xlink:href="https://github.com/tp318">github.com/tp318</a></text>
+  <g transform="translate(10, 339)" class="msg-5">
+    <rect width="415" height="92" rx="18" class="bubble" />
+    <text x="15" y="27">I am comfortable with C++ and Python.</text>
+    <text x="15" y="50">You can find out about my skills and projects at</text>
+    <text x="15" y="73">
+      <a xlink:href="https://github.com/tp318">github.com/tp318</a>
+    </text>
   </g>
 
   <!-- typing 6 -->
-  <g transform="translate(10, 438)" class="typing-6">
+  <g transform="translate(10, 437)" class="typing-6">
     <rect x="8.27246" width="69.7276" height="42" rx="20.9774" class="bubble" />
     <circle cx="13.591" cy="33.091" r="7.68185" class="bubble" />
     <circle cx="3.54547" cy="41.9547" r="3.54547" class="bubble" />
@@ -371,7 +374,7 @@
   </g>
 
   <!-- Have a great... -->
-  <g transform="translate(10, 438)" class="msg-6">
+  <g transform="translate(10, 437)" class="msg-6">
     <rect width="260" height="42" rx="18" class="bubble" />
     <text x="15" y="27">Have a great Wednesday! <tspan class="emoji">✌🏻</tspan></text>  
   </g>
