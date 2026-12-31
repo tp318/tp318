@@ -298,7 +298,7 @@
   <g transform="translate(10, 120)" class="msg-3">
     <rect width="370" height="92" rx="18" class="bubble" />
     <text x="15" y="27">I’m into AI/ML, particularly LLMs, RAG,</text>
-    <text x="15" y="50">Agentic AI and ML/DL.</text>
+    <text x="15" y="50">Agentic AI and NLP.</text>
     <text x="15" y="73">Always happy to chat about any of these.</text>
   </g>
 
@@ -352,7 +352,7 @@
     <text x="15" y="27">I am comfortable with C++ and Python.</text>
     <text x="15" y="50">You can find out about my skills and projects at</text>
     <text x="15" y="73">
-      <a xlink:href="https://tp318.github.io/My-Portfolio/">My Portfolio</a>
+      <a xlink:href="https://github.com/tp318">github.com/tp318</a>
     </text>
   </g>
 
@@ -375,7 +375,7 @@
 
   <!-- Have a great... -->
   <g transform="translate(10, 437)" class="msg-6">
-    <rect width="260" height="42" rx="18" class="bubble" />
-    <text x="15" y="27">Have a great Wednesday! <tspan class="emoji">✌🏻</tspan></text>  
+    <rect width="245" height="42" rx="18" class="bubble" />
+    <text x="15" y="27">Have a great Thursday! <tspan class="emoji">✌🏻</tspan></text>  
   </g>
 </svg>
